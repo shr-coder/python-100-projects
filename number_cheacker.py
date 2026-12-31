@@ -1,3 +1,4 @@
+#project 3 (Number cheacker )
 num = float(input("Enter a number : "))
 
 if num%2==0:
